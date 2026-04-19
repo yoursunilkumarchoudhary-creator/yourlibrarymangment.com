@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Library Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <h1>📚 Library Dashboard</h1>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>New Admission</h2>
+    <input type="text" placeholder="Enter Name">
+    <input type="date">
+    <button>Add</button>
+  </div>
+
+  <div class="card">
+    <h2>Aspirants List</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Join Date</th>
+          <th>Status</th>
+          <th>Attendance</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Rahul</td>
+          <td>2026-04-12</td>
+          <td><span class="badge active">Active</span></td>
+          <td><button class="mark">Mark</button></td>
+        </tr>
+        <tr>
+          <td>Amit</td>
+          <td>2026-04-15</td>
+          <td><span class="badge active">Active</span></td>
+          <td><button class="mark">Mark</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+</body>
+</html>
